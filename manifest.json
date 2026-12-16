@@ -1,0 +1,10 @@
+{
+  "name": "AI-Hot · 全球 AI 热点",
+  "short_name": "AI-Hot",
+  "description": "实时聚合全球大模型发布与 AI Agent 智能体热点",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f1115",
+  "theme_color": "#0f1115",
+  "icons": []
+}

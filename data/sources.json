@@ -1,0 +1,8 @@
+[
+  { "name": "OpenAI News", "url": "https://openai.com/news/rss.xml", "category": "model", "lang": "en" },
+  { "name": "Hugging Face Blog", "url": "https://huggingface.co/blog/feed.xml", "category": "model", "lang": "en" },
+  { "name": "VentureBeat AI", "url": "https://venturebeat.com/category/ai/feed/", "category": "agent", "lang": "en" },
+  { "name": "TechCrunch AI", "url": "https://techcrunch.com/category/artificial-intelligence/feed/", "category": "agent", "lang": "en" },
+  { "name": "The Verge AI", "url": "https://www.theverge.com/ai-artificial-intelligence/rss/index.xml", "category": "agent", "lang": "en" },
+  { "name": "The Decoder", "url": "https://the-decoder.com/feed/", "category": "model", "lang": "en" }
+]
